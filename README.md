@@ -6,7 +6,7 @@
 
 Developed by **ClickApp Team**.
 
----
+----
 
 ## 🛠️ Tech Stack
 
@@ -16,7 +16,7 @@ Developed by **ClickApp Team**.
 - **Styling:** Tailwind CSS
 - **Deployment:** Vercel
 
----
+----
 
 ## ✨ Key Features
 
@@ -26,7 +26,7 @@ Developed by **ClickApp Team**.
 - **Interactive Pre-order CTA:** High-conversion "Launch" component with custom-built cinematic assets.
 - **Optimized for Mobile:** Every 3D coordinate and UI element is fine-tuned for a seamless experience on all devices.
 
----
+----
 
 ## 🚀 Performance & Design Philosophy
 
@@ -35,7 +35,7 @@ The project follows a **"Premium Dark"** and minimalist design aesthetic.
 - **Matte Black Everything:** Leveraging deep contrasts and vibrant orange accents (`#FF4D00`).
 - **Precision Engineering:** Using `Suspense` and `useGLTF.preload` to ensure smooth loading of complex 3D assets.
 
----
+----
 
 ## 💻 Local Development
 
