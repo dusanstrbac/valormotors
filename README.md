@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🏎️ APEX PROTOCOL // VALOR MOTORS
 
-## Getting Started
+![Apex Hero](public/og-image.jpg)
 
-First, run the development server:
+**Apex Protocol** is a high-performance automotive showcase built with **Next.js**, **Three.js (React Three Fiber)**, and **Framer Motion**. It features a 3D-driven scroll experience designed to push the boundaries of HMI (Human-Machine Interface) architecture and web performance.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Developed by **ClickApp Team**.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠️ Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Framework:** Next.js 15 (App Router)
+- **3D Engine:** Three.js / React Three Fiber / Drei
+- **Animations:** Framer Motion
+- **Styling:** Tailwind CSS
+- **Deployment:** Vercel
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## ✨ Key Features
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Adaptive 3D Scrollytelling:** A fully responsive 3D model that reacts to scroll progress, changing perspectives as the story unfolds.
+- **Bento Engineering Grid:** A minimalist, technical grid showcasing vehicle specifications with "Power-On" hover effects.
+- **Cybercore UI:** A specialized section focusing on internal systems and neural-link interfaces.
+- **Interactive Pre-order CTA:** High-conversion "Launch" component with custom-built cinematic assets.
+- **Optimized for Mobile:** Every 3D coordinate and UI element is fine-tuned for a seamless experience on all devices.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 🚀 Performance & Design Philosophy
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The project follows a **"Premium Dark"** and minimalist design aesthetic. 
+- **Friendship before transaction:** The UI is designed to feel inviting yet exclusive.
+- **Matte Black Everything:** Leveraging deep contrasts and vibrant orange accents (`#FF4D00`).
+- **Precision Engineering:** Using `Suspense` and `useGLTF.preload` to ensure smooth loading of complex 3D assets.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 💻 Local Development
+
+1. **Clone the repository:**
+    ```bash
+    git clone [https://github.com/dusanstrbac/apex-protocol.git](https://github.com/dusanstrbac/apex-protocol.git)
+
+2. **Install the dependencies:**
+    ```bash
+    npm install
+
+3. **Add your assets:**
+   Place the .glb car model in /public/models/ and images in /public/.
+
+4. **Run the development server:**
+    ```bash
+    npm run dev
+
+## 📄 License
+Internal Project // ClickApp Belgrade Hub.
+Built with precision by [Dušan Štrbac](https://github.com/dusanstrbac).
+
